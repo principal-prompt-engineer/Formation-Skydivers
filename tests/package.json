@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "jsdom": "^31.3.0",
+    "leaflet": "^1.9.4",
+    "leaflet-rotate": "^0.2.8",
+    "three": "^0.128.0"
+  }
+}

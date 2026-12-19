@@ -1,0 +1,37 @@
+<header>
+  <div class="brand"><i></i>Formation Skydivers</div>
+  <input id="hsearch" type="search" placeholder="Search a place" aria-label="Search a place" autocomplete="off">
+  <button class="ib" id="cmdbtn" aria-label="Command palette" title="Commands (Ctrl/Cmd+K)"><svg viewBox="0 0 24 24"><path d="m5 8 4 4-4 4M12 17h7"/></svg></button>
+  <button class="ib" id="locate" aria-label="Locate me" title="Locate me"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+</header>
+<div class="workspace">
+  <nav class="rail" aria-label="Sections" id="rail"></nav>
+  <aside class="side" id="side" aria-label="Side panel"><div class="inner" id="sideinner">
+    <section id="sec-jump"><div class="sh"><h2>Jump</h2></div><div class="sb sdhost" id="jumpbody"></div>
+      <div class="sf"><button class="btn" id="sd-go">Launch</button><button class="btn ghost" id="sd-stop">Stop</button></div></section>
+    <section id="sec-map" hidden><div class="sh"><h2>Map</h2></div><div class="sb" id="mapbody"></div></section>
+    <section id="sec-models" hidden><div class="sh"><h2>Models</h2></div><div class="sb" id="modbody"></div></section>
+    <section id="sec-settings" hidden><div class="sh"><h2>Settings</h2></div><div class="sb" id="setbody"></div></section>
+  </div></aside>
+  <div class="handle v sphandle" id="h-side" role="separator" aria-orientation="vertical" aria-label="Resize side panel" tabindex="0"></div>
+  <div class="main" id="main">
+    <div class="mapwrap" id="mapwrap">
+      <div id="map2d"></div><canvas id="c3d" aria-label="3D view"></canvas>
+      <div id="tr" class="ov"><button id="vtog" class="vt" type="button"></button><button id="cmp" class="e3d-btn" type="button" hidden></button><div id="pad"></div></div>
+      <div id="hud" class="ov" hidden></div>
+      <div id="attr"></div>
+    </div>
+    <div class="handle h" id="h-bottom" role="separator" aria-orientation="horizontal" aria-label="Resize jump profile" tabindex="0"></div>
+    <section class="bottom" id="bottom" aria-label="Jump profile">
+      <div class="bh"><b>Jump profile</b><span class="lg"><i style="background:#e8453c"></i>highest</span><span class="lg"><i style="background:#2a9d8f"></i>average</span><span class="lg"><i style="background:#e9c46a"></i>lowest</span><span class="lg"><i style="background:#8d99a6"></i>aircraft</span></div>
+      <div class="tp" id="tp" role="toolbar" aria-label="Playback and camera"></div>
+      <div id="chart"></div>
+    </section>
+  </div>
+</div>
+<footer>
+  <span id="coords">Hover the map</span><span id="zl" class="opt">Zoom \u2013</span><span id="vm" class="opt">2D map</span>
+  <span class="sp"></span><span class="chip" id="phase">Ready</span><button id="proftog" class="opt" aria-label="Toggle jump profile">Profile \u25BE</button><span class="opt">Build v4-2026-12-19</span>
+</footer>
+<div id="toast" role="status"></div>
+<dialog id="cmd" aria-label="Command palette"><input id="cmdin" placeholder="Type a command" aria-label="Command"><div id="cmdlist"></div></dialog>
